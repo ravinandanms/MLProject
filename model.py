@@ -6,7 +6,7 @@ from sklearn.model_selection import train_test_split
 from sklearn.linear_model import LinearRegression
 
 def train_model():
-    df = pd.read_csv("factory_energy_consumption.csv")
+    df = pd.read_csv("factory_energy_consumption.xlsx")
     df.dropna(inplace=True)
 
     # Convert Date
