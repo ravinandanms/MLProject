@@ -1,0 +1,45 @@
+Date,Time,Area,Device,Energy_kWh,Occupancy,Hour,Is_Weekend,Energy_per_Person,Cost_INR
+2026-02-01,00:00,Boiler Room,Heater,3.2,0,0,True,3.2,27.2
+2026-02-01,01:00,Boiler Room,Heater,3.15,0,1,True,3.15,26.78
+2026-02-01,02:00,Cold Storage,Compressor,2.4,0,2,True,2.4,20.4
+2026-02-01,03:00,Cold Storage,Compressor,2.35,0,3,True,2.35,19.98
+2026-02-01,04:00,Power Room,Transformer,1.9,0,4,True,1.9,16.15
+2026-02-01,05:00,Power Room,Transformer,1.95,0,5,True,1.95,16.58
+2026-02-01,06:00,Production Line A,Conveyor Motor,2.6,4,6,True,0.65,22.1
+2026-02-01,07:00,Production Line A,Conveyor Motor,2.75,5,7,True,0.55,23.38
+2026-02-01,08:00,Assembly Unit,Robotic Arm,3.8,6,8,True,0.63,32.3
+2026-02-01,09:00,Assembly Unit,Robotic Arm,4.1,6,9,True,0.68,34.85
+2026-02-01,14:00,Quality Control,Laboratory Equipment,1.60,3,14,True,0.53,13.60
+2026-02-01,15:00,Quality Control,Laboratory Equipment,1.75,3,15,True,0.58,14.88
+2026-02-01,16:00,Production Line B,Hydraulic Press,4.50,6,16,True,0.75,38.25
+2026-02-01,17:00,Production Line B,Hydraulic Press,4.70,6,17,True,0.78,39.95
+2026-02-01,18:00,Production Line A,Conveyor Motor,3.10,5,18,True,0.62,26.35
+2026-02-01,19:00,Production Line A,Conveyor Motor,3.25,5,19,True,0.65,27.63
+2026-02-01,20:00,Warehouse,Forklift Charger,1.95,2,20,True,0.98,16.58
+2026-02-01,21:00,Warehouse,Lighting System,0.95,2,21,True,0.48,8.08
+2026-02-01,22:00,Security Office,CCTV System,0.55,1,22,True,0.55,4.68
+2026-02-01,23:00,Security Office,CCTV System,0.58,1,23,True,0.58,4.93
+2026-02-02,00:00,Boiler Room,Heater,3.25,0,0,False,3.25,27.63
+2026-02-02,01:00,Boiler Room,Heater,3.18,0,1,False,3.18,27.03
+2026-02-02,02:00,Cold Storage,Compressor,2.45,0,2,False,2.45,20.83
+2026-02-02,03:00,Cold Storage,Compressor,2.50,0,3,False,2.50,21.25
+2026-02-02,04:00,Power Room,Transformer,1.98,0,4,False,1.98,16.83
+2026-02-02,05:00,Power Room,Transformer,2.00,0,5,False,2.00,17.00
+2026-02-02,06:00,Production Line A,Conveyor Motor,2.70,4,6,False,0.68,22.95
+2026-02-02,07:00,Production Line A,Conveyor Motor,2.85,5,7,False,0.57,24.23
+2026-02-02,08:00,Assembly Unit,Robotic Arm,3.90,6,8,False,0.65,33.15
+2026-02-02,09:00,Assembly Unit,Robotic Arm,4.20,6,9,False,0.70,35.70
+2026-02-02,10:00,Packaging Area,Sealing Machine,2.35,3,10,False,0.78,19.98
+2026-02-02,11:00,Packaging Area,Sealing Machine,2.50,3,11,False,0.83,21.25
+2026-02-02,12:00,Canteen,Induction Stove,1.55,5,12,False,0.31,13.18
+2026-02-02,13:00,Canteen,Exhaust Fan,0.90,4,13,False,0.23,7.65
+2026-02-02,14:00,Quality Control,Laboratory Equipment,1.65,3,14,False,0.55,14.03
+2026-02-02,15:00,Quality Control,Laboratory Equipment,1.80,3,15,False,0.60,15.30
+2026-02-02,16:00,Production Line B,Hydraulic Press,4.65,6,16,False,0.78,39.53
+2026-02-02,17:00,Production Line B,Hydraulic Press,4.85,6,17,False,0.81,41.23
+2026-02-02,18:00,Production Line A,Conveyor Motor,3.20,5,18,False,0.64,27.20
+2026-02-02,19:00,Production Line A,Conveyor Motor,3.35,5,19,False,0.67,28.48
+2026-02-02,20:00,Warehouse,Forklift Charger,2.05,2,20,False,1.03,17.43
+2026-02-02,21:00,Warehouse,Lighting System,1.05,2,21,False,0.53,8.93
+2026-02-02,22:00,Security Office,CCTV System,0.60,1,22,False,0.60,5.10
+2026-02-02,23:00,Security Office,CCTV System,0.62,1,23,False,0.62,5.27
